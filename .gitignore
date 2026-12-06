@@ -8,3 +8,4 @@ __pycache__/
 !.env.example
 data/
 screen-recording-outline.md
+predictions.csv
