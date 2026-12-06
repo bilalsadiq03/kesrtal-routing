@@ -1,0 +1,57 @@
+{
+  "Billing": {
+    "precision": 0.9675925925925926,
+    "recall": 0.9812206572769953,
+    "f1-score": 0.9743589743589743,
+    "support": 213.0
+  },
+  "Filters & Consumables": {
+    "precision": 0.9473684210526315,
+    "recall": 0.9519230769230769,
+    "f1-score": 0.9496402877697842,
+    "support": 208.0
+  },
+  "Installs & Demo": {
+    "precision": 0.9363057324840764,
+    "recall": 0.9865771812080537,
+    "f1-score": 0.9607843137254902,
+    "support": 149.0
+  },
+  "Product Advice": {
+    "precision": 0.9602649006622517,
+    "recall": 0.9666666666666667,
+    "f1-score": 0.9634551495016611,
+    "support": 150.0
+  },
+  "Repairs": {
+    "precision": 0.9757869249394673,
+    "recall": 0.9572446555819477,
+    "f1-score": 0.9664268585131894,
+    "support": 421.0
+  },
+  "Returns & Replacement": {
+    "precision": 0.9810126582278481,
+    "recall": 0.9337349397590361,
+    "f1-score": 0.9567901234567902,
+    "support": 166.0
+  },
+  "Warranty Claims": {
+    "precision": 0.9328358208955224,
+    "recall": 0.9541984732824428,
+    "f1-score": 0.9433962264150944,
+    "support": 131.0
+  },
+  "accuracy": 0.96105702364395,
+  "macro avg": {
+    "precision": 0.9573095786934843,
+    "recall": 0.9616522358140314,
+    "f1-score": 0.9592645619629978,
+    "support": 1438.0
+  },
+  "weighted avg": {
+    "precision": 0.9614429987783635,
+    "recall": 0.96105702364395,
+    "f1-score": 0.9610685327908075,
+    "support": 1438.0
+  }
+}

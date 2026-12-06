@@ -1,0 +1,8 @@
+Temporal CRM validation rows: 1438
+Training rows: 9384
+Linear SVM accuracy: 96.2448%
+Linear SVM macro F1: 96.0543%
+Calibrated SVM accuracy: 96.1057%
+Calibrated SVM macro F1: 95.9265%
+Calibrated errors: 56 / 1438 (3.89%)
+At confidence >= 0.65: coverage 96.31%; accuracy on eligible cases 97.47%; eligible errors 35
